@@ -221,9 +221,9 @@ class UykuWheelPicker @JvmOverloads constructor(
         scroller.fling(0, start, 0, (-velocityY).roundToInt(), 0, 0, minY, maxY)
         var target = Math.round(scroller.finalY / rowH) * rowH
         if (!cyclic) target = target.coerceIn(0f, maxOffset())
-        val duration = scroller.duration
         scroller.forceFinished(true)
-        animateTo(target, (duration * 0.9f).roundToInt().coerceIn(220, 1400))
+        val rows = kotlin.math.abs(target - start) / rowH
+        animateTo(target, (240f + rows * 55f).roundToInt().coerceIn(220, 1400))
     }
 
     private fun onOffsetChanged() {

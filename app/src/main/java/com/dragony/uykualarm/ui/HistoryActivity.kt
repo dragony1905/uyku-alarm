@@ -367,7 +367,7 @@ class HistoryActivity : UykuBaseActivity() {
 
         val times = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
-            baselineAligned = false
+            isBaselineAligned = false
         }
         val bedWheel = UykuTimeWheel(this)
         val wakeWheel = UykuTimeWheel(this)
