@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uyku_hist_title">Uyku geçmişi</string>
+    <string name="uyku_hist_range_7">7 gün</string>
+    <string name="uyku_hist_range_30">30 gün</string>
+    <string name="uyku_hist_chart_title">Gece başına uyku</string>
+    <string name="uyku_hist_chart_empty">Henüz kayıtlı gece yok</string>
+    <string name="uyku_hist_goal_label">Hedef %1$s</string>
+    <string name="uyku_hist_chart_desc">Uyku grafiği. Ortalama %1$s. %2$s</string>
+
+    <string name="uyku_hist_stat_avg">Ort. uyku</string>
+    <string name="uyku_hist_stat_bed">Ort. yatış</string>
+    <string name="uyku_hist_stat_wake">Ort. kalkış</string>
+    <string name="uyku_hist_stat_none">–</string>
+    <string name="uyku_hist_goal_met">%2$d gecenin %1$d tanesinde hedefe ulaştın</string>
+    <string name="uyku_hist_goal_none">Ortalamaları görmek için birkaç gece kaydet.</string>
+
+    <string name="uyku_hist_section_nights">Geceler</string>
+    <string name="uyku_hist_empty_list">Henüz gece yok. Eklemek için + simgesine dokun.</string>
+    <string name="uyku_hist_show_more">Daha fazla göster</string>
+    <string name="uyku_hist_time_range">%1$s → %2$s</string>
+    <string name="uyku_hist_row_desc">%1$s, %2$s ile %3$s arası, %4$s</string>
+    <string name="uyku_hist_row_hint">Düzenlemek için dokun, silmek için basılı tut</string>
+
+    <string name="uyku_hist_add">Gece ekle</string>
+    <string name="uyku_hist_edit_title">Geceyi düzenle</string>
+    <string name="uyku_hist_wake_day">Uyandığın gün</string>
+    <string name="uyku_hist_today">Bugün</string>
+    <string name="uyku_hist_yesterday">Dün</string>
+    <string name="uyku_hist_day_label">%1$s, %2$s</string>
+    <string name="uyku_hist_bedtime">Yatış</string>
+    <string name="uyku_hist_wake">Kalkış</string>
+    <string name="uyku_hist_quality">Kalite</string>
+    <string name="uyku_hist_quality_none">–</string>
+    <string name="uyku_hist_duration_preview">Uyku: %1$s</string>
+    <string name="uyku_hist_delete_night">Geceyi sil</string>
+
+    <string name="uyku_hist_too_short">Bir gece en az 10 dakika olmalı.</string>
+    <string name="uyku_hist_too_long">Bir gece 20 saatten uzun olamaz.</string>
+    <string name="uyku_hist_in_future">Kalkış saati gelecekte olamaz.</string>
+
+    <string name="uyku_hist_delete_title">Bu gece silinsin mi?</string>
+    <string name="uyku_hist_deleted">Gece silindi</string>
+    <string name="uyku_hist_undo">Geri al</string>
+</resources>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings screen (SettingsActivity). Turkish: values-tr/uyku_settings_strings.xml -->
+<resources>
+    <string name="uyku_set_title">Settings</string>
+
+    <!-- Appearance -->
+    <string name="uyku_set_section_appearance">Appearance</string>
+    <string name="uyku_set_theme_system">System</string>
+    <string name="uyku_set_theme_light">Light</string>
+    <string name="uyku_set_theme_dark">Dark</string>
+    <string name="uyku_set_theme_black">Pure black</string>
+    <string name="uyku_set_theme_white">Pure white</string>
+    <string name="uyku_set_accent">Accent color</string>
+    <string name="uyku_set_accent_night">Night</string>
+    <string name="uyku_set_accent_ocean">Ocean</string>
+    <string name="uyku_set_accent_teal">Teal</string>
+    <string name="uyku_set_accent_lavender">Lavender</string>
+    <string name="uyku_set_accent_rose">Rose</string>
+    <string name="uyku_set_accent_sunset">Sunset</string>
+
+    <!-- Alarm -->
+    <string name="uyku_set_section_alarm">Alarm</string>
+    <string name="uyku_set_fade">Gentle wake-up</string>
+    <string name="uyku_set_fade_sub">The sound starts softly and gets louder over this time</string>
+    <string name="uyku_set_seconds">%1$d s</string>
+    <string name="uyku_set_snooze">Snooze length</string>
+    <string name="uyku_set_snooze_sub">How long the alarm waits when you snooze it</string>
+    <string name="uyku_set_sound">Alarm sound</string>
+    <string name="uyku_set_sound_default">Default alarm sound</string>
+    <string name="uyku_set_auto_stop">Stop ringing after</string>
+    <string name="uyku_set_auto_stop_sub">An alarm nobody turns off goes quiet after this time</string>
+    <string name="uyku_set_end_session">Turning off the alarm ends my sleep</string>
+    <string name="uyku_set_end_session_sub">If you tapped Good night, the night is saved to your history</string>
+
+    <!-- Bedtime -->
+    <string name="uyku_set_section_bedtime">Bedtime</string>
+    <string name="uyku_set_bedtime_on">Bedtime reminder</string>
+    <string name="uyku_set_bedtime_on_sub">A gentle nudge to start winding down</string>
+    <string name="uyku_set_bedtime">Bedtime</string>
+    <string name="uyku_set_days">Days</string>
+    <string name="uyku_set_days_min">Keep at least one day</string>
+    <string name="uyku_set_before">Remind me</string>
+    <string name="uyku_set_before_at">At bedtime</string>
+    <string name="uyku_set_before_min">%1$d min before</string>
+    <string name="uyku_set_before_hour">1 hour before</string>
+    <string name="uyku_set_goal">Sleep goal</string>
+    <string name="uyku_set_goal_sub">How long you want to sleep each night</string>
+
+    <!-- Permissions -->
+    <string name="uyku_set_section_permissions">Make sure alarms ring</string>
+    <string name="uyku_set_notifications">Notifications</string>
+    <string name="uyku_set_notifications_sub">Needed for alarms and bedtime reminders</string>
+    <string name="uyku_set_exact">Exact alarms</string>
+    <string name="uyku_set_exact_sub">Lets alarms ring at the exact minute</string>
+    <string name="uyku_set_fullscreen">Full-screen alarm</string>
+    <string name="uyku_set_fullscreen_sub">Shows the alarm over the lock screen</string>
+    <string name="uyku_set_allowed">Allowed</string>
+    <string name="uyku_set_not_allowed">Not allowed</string>
+    <string name="uyku_set_permissions_note">If one of these is off, an alarm may ring late or without a screen.</string>
+
+    <!-- Language -->
+    <string name="uyku_set_section_language">Language</string>
+    <string name="uyku_set_lang_system">System</string>
+    <string name="uyku_set_lang_tr" translatable="false">Türkçe</string>
+    <string name="uyku_set_lang_en" translatable="false">English</string>
+
+    <!-- Data -->
+    <string name="uyku_set_section_data">Data</string>
+    <string name="uyku_set_reset">Delete sleep history</string>
+    <string name="uyku_set_data_local">All data stays on this phone.</string>
+    <string name="uyku_set_reset_title">Delete sleep history?</string>
+    <string name="uyku_set_reset_message">Every recorded night will be deleted. Your alarms and settings stay. This can\'t be undone.</string>
+    <string name="uyku_set_cancel">Cancel</string>
+    <string name="uyku_set_delete">Delete</string>
+    <string name="uyku_set_reset_done">Sleep history deleted</string>
+
+    <!-- About -->
+    <string name="uyku_set_section_about">About</string>
+    <string name="uyku_set_version">Version</string>
+    <string name="uyku_set_source">Source code on GitHub</string>
+    <string name="uyku_set_source_sub">Free and open source</string>
+    <string name="uyku_set_open_failed">Couldn\'t open this screen</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uyku_wheel_hour">Saat</string>
+    <string name="uyku_wheel_minute">Dakika</string>
+    <string name="uyku_wheel_desc">%1$s, %2$s</string>
+    <string name="uyku_sheet_close">Kapat</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wheel picker, time wheel and glass sheet strings (part C). -->
+<resources>
+    <string name="uyku_wheel_hour">Hour</string>
+    <string name="uyku_wheel_minute">Minute</string>
+    <!-- Spoken by TalkBack: "Hour, 07" -->
+    <string name="uyku_wheel_desc">%1$s, %2$s</string>
+    <string name="uyku_sheet_close">Close</string>
+</resources>

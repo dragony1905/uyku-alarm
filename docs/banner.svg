@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Uyku ve Alarm — Yumuşak alarmlar, daha iyi geceler. Gentle alarms, better nights." xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Uyku ve Alarm</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D0B2B"/>
+      <stop offset="0.55" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#2E1065"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="20"/>
+      <feOffset dy="16"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.30"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="cardShadow" x="-30%" y="-40%" width="160%" height="190%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="10"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="glassStrong" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.90"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.60"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <clipPath id="phoneClip">
+      <rect x="846" y="64" width="292" height="540" rx="50"/>
+    </clipPath>
+    <!-- the app's crescent mark, drawn on the 108 unit launcher grid -->
+    <g id="mark">
+      <path d="M75.13 63.72 A26 26 0 0 1 64.91 78.30" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M78.10 70.10 A31 31 0 0 1 67.78 82.39" fill="none" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M47.95 36.10 A21 21 0 1 0 70.61 61.02 A17 17 0 0 1 47.95 36.10 Z" fill="#FFFFFF"/>
+      <path d="M70 29 Q71.2 35.8 78 37 Q71.2 38.2 70 45 Q68.8 38.2 62 37 Q68.8 35.8 70 29 Z" fill="#FFFFFF"/>
+      <circle cx="79" cy="47" r="1.8" fill="#FFFFFF" fill-opacity="0.85"/>
+    </g>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="640" rx="44" fill="url(#bg)"/>
+
+  <!-- soft color blobs -->
+  <g filter="url(#blur)">
+    <circle cx="170" cy="120" r="200" fill="#4F46E5" opacity="0.85"/>
+    <circle cx="520" cy="610" r="190" fill="#8B5CF6" opacity="0.55"/>
+    <circle cx="1010" cy="110" r="210" fill="#6366F1" opacity="0.75"/>
+    <circle cx="1180" cy="560" r="170" fill="#C084FC" opacity="0.45"/>
+    <circle cx="720" cy="300" r="130" fill="#38BDF8" opacity="0.22"/>
+  </g>
+
+  <!-- faint stars -->
+  <g fill="#FFFFFF">
+    <circle cx="640" cy="92" r="1.8" fill-opacity="0.55"/>
+    <circle cx="742" cy="170" r="1.3" fill-opacity="0.45"/>
+    <circle cx="420" cy="70" r="1.4" fill-opacity="0.40"/>
+    <circle cx="600" cy="236" r="1.2" fill-opacity="0.35"/>
+    <circle cx="1210" cy="250" r="1.5" fill-opacity="0.45"/>
+    <circle cx="1236" cy="80" r="1.2" fill-opacity="0.40"/>
+    <circle cx="770" cy="600" r="1.3" fill-opacity="0.35"/>
+    <path d="M690 130 Q691 137 698 138 Q691 139 690 146 Q689 139 682 138 Q689 137 690 130 Z" fill-opacity="0.7"/>
+  </g>
+
+  <g font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+
+  <!-- ===== left: text ===== -->
+  <!-- app icon tile -->
+  <g filter="url(#cardShadow)">
+    <rect x="96" y="104" width="112" height="112" rx="30" fill="url(#night)"/>
+  </g>
+  <path d="M126 104 H178 C195 104 208 117 208 134 V146 C170 136 130 142 96 152 V134 C96 117 109 104 126 104 Z" fill="#FFFFFF" opacity="0.16"/>
+  <rect x="96.75" y="104.75" width="110.5" height="110.5" rx="29.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <use xlink:href="#mark" transform="translate(96 104) scale(1.037)"/>
+
+  <text x="92" y="318" font-size="68" font-weight="700" fill="#FFFFFF" letter-spacing="-1.5">Uyku ve Alarm</text>
+  <text x="94" y="372" font-size="30" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Yumuşak alarmlar, daha iyi geceler.</text>
+  <text x="94" y="412" font-size="20" font-weight="400" fill="#FFFFFF" fill-opacity="0.72">Gentle alarms, better nights · Sleep &amp; Alarm</text>
+
+  <!-- feature chips -->
+  <g font-size="17" font-weight="600" fill="#FFFFFF">
+    <rect x="94" y="446" width="204" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="196" y="473" text-anchor="middle">Yumuşak uyandırma</text>
+    <rect x="310" y="446" width="152" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="386" y="473" text-anchor="middle">Uyku geçmişi</text>
+    <rect x="474" y="446" width="134" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="541" y="473" text-anchor="middle">Reklam yok</text>
+  </g>
+
+  <rect x="94" y="506" width="514" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="118" cy="527" r="6" fill="#C4B5FD"/>
+  <text x="134" y="534" font-size="19" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Sleep &amp; Alarm · Android 8.0+ · Türkçe / English</text>
+
+  <!-- ===== right: glass phone ===== -->
+  <g filter="url(#shadow)">
+    <rect x="846" y="64" width="292" height="540" rx="50" fill="url(#glass)"/>
+  </g>
+  <g clip-path="url(#phoneClip)">
+    <path d="M846 64 H1138 V196 C1060 170 940 200 846 186 Z" fill="url(#sheen)" opacity="0.5"/>
+  </g>
+  <rect x="846.75" y="64.75" width="290.5" height="538.5" rx="49.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <!-- speaker -->
+  <rect x="962" y="82" width="60" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.35"/>
+
+  <!-- moon with glow -->
+  <circle cx="992" cy="146" r="34" fill="#A78BFA" opacity="0.55" filter="url(#softBlur)"/>
+  <use xlink:href="#mark" transform="translate(992 146) scale(1.05) translate(-54 -57)"/>
+
+  <!-- next alarm -->
+  <text x="992" y="210" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF" fill-opacity="0.72" letter-spacing="1.2">SONRAKİ ALARM</text>
+  <text x="992" y="260" text-anchor="middle" font-size="52" font-weight="700" fill="#FFFFFF" letter-spacing="-1">07:00</text>
+  <text x="992" y="284" text-anchor="middle" font-size="13" font-weight="500" fill="#FFFFFF" fill-opacity="0.72">8 sa 15 dk sonra · yumuşak</text>
+
+  <!-- tonight card -->
+  <rect x="866" y="300" width="252" height="58" rx="22" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="884" y="325" font-size="14" font-weight="700" fill="#FFFFFF">Bu gece</text>
+  <text x="884" y="344" font-size="12" font-weight="500" fill="#FFFFFF" fill-opacity="0.70">Hedef 8 sa</text>
+  <rect x="1000" y="312" width="106" height="34" rx="17" fill="url(#night)"/>
+  <rect x="1000.5" y="312.5" width="105" height="33" rx="16.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="1053" y="334" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">İyi geceler</text>
+
+  <!-- alarm rows -->
+  <g>
+    <rect x="866" y="370" width="252" height="54" rx="20" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+    <text x="884" y="396" font-size="22" font-weight="700" fill="#FFFFFF">07:00</text>
+    <text x="884" y="414" font-size="11" font-weight="500" fill="#FFFFFF" fill-opacity="0.70">Pzt–Cum · Yumuşak</text>
+    <rect x="1056" y="384" width="46" height="26" rx="13" fill="url(#night)"/>
+    <circle cx="1089" cy="397" r="10.5" fill="#FFFFFF"/>
+
+    <rect x="866" y="432" width="252" height="54" rx="20" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+    <text x="884" y="458" font-size="22" font-weight="700" fill="#FFFFFF">09:30</text>
+    <text x="884" y="476" font-size="11" font-weight="500" fill="#FFFFFF" fill-opacity="0.70">Cmt, Paz · Hafta sonu</text>
+    <rect x="1056" y="446" width="46" height="26" rx="13" fill="url(#night)"/>
+    <circle cx="1089" cy="459" r="10.5" fill="#FFFFFF"/>
+
+    <rect x="866" y="494" width="252" height="54" rx="20" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="884" y="520" font-size="22" font-weight="700" fill="#FFFFFF" fill-opacity="0.55">06:15</text>
+    <text x="884" y="538" font-size="11" font-weight="500" fill="#FFFFFF" fill-opacity="0.50">Bir kez · Spor</text>
+    <rect x="1056" y="508" width="46" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.20"/>
+    <circle cx="1069" cy="521" r="10.5" fill="#FFFFFF" fill-opacity="0.9"/>
+  </g>
+
+  <!-- floating glass + button -->
+  <g filter="url(#cardShadow)">
+    <circle cx="992" cy="572" r="22" fill="url(#night)"/>
+  </g>
+  <circle cx="992" cy="572" r="21.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.5"/>
+  <g stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round">
+    <path d="M992 563 V581"/>
+    <path d="M983 572 H1001"/>
+  </g>
+
+  <!-- floating sleep history card -->
+  <g filter="url(#cardShadow)">
+    <rect x="652" y="420" width="210" height="128" rx="26" fill="url(#glassStrong)"/>
+  </g>
+  <rect x="652.75" y="420.75" width="208.5" height="126.5" rx="25.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <text x="674" y="448" font-size="13" font-weight="600" fill="#FFFFFF" fill-opacity="0.75">Son 7 gece</text>
+  <text x="840" y="448" text-anchor="end" font-size="13" font-weight="700" fill="#FFFFFF">7 sa 42 dk</text>
+  <path d="M674 486 H840" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <g fill="#FFFFFF">
+    <rect x="676" y="494" width="14" height="40" rx="5" fill-opacity="0.45"/>
+    <rect x="700" y="482" width="14" height="52" rx="5" fill-opacity="0.45"/>
+    <rect x="724" y="500" width="14" height="34" rx="5" fill-opacity="0.45"/>
+    <rect x="748" y="478" width="14" height="56" rx="5" fill-opacity="0.45"/>
+    <rect x="772" y="488" width="14" height="46" rx="5" fill-opacity="0.45"/>
+    <rect x="796" y="484" width="14" height="50" rx="5" fill-opacity="0.45"/>
+    <rect x="820" y="474" width="14" height="60" rx="5" fill="#C4B5FD"/>
+  </g>
+
+  <!-- floating bedtime chip -->
+  <g filter="url(#cardShadow)">
+    <rect x="1030" y="100" width="200" height="48" rx="24" fill="url(#glassStrong)"/>
+  </g>
+  <rect x="1030.75" y="100.75" width="198.5" height="46.5" rx="23.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <g transform="translate(1056 124)" fill="none" stroke="#FDE68A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-8 5 C-6 2 -6 0 -6 -3 A6 6 0 0 1 6 -3 C6 0 6 2 8 5 Z"/>
+    <path d="M-2.5 8.5 A2.5 2.5 0 0 0 2.5 8.5"/>
+  </g>
+  <text x="1074" y="130" font-size="15" font-weight="700" fill="#FFFFFF">Yatma saati 23:00</text>
+
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxYjY4ZmMwNS1kOTM1LTQ2YTQtOTlmNy0yNDkzNjViY2U0YjkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaI5LC2oxyPdC0DN93kWTifwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2OTI2Y2VmOS0wMjdlLTRiYjQtYWRiMy03NGU4MzBmZWNmYWJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNorDzivtKNcUuqi/yxlF0hXwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg/x3AchrmuIhl7vZdoL57gPBXozvaaxUJkfQ7kbZfYaakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEeKy/bwe53Ze4ABryqYnhQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDNbNLc80SfGQfiCxy+ZZn3vKV/dhvB9KLa/D14IuCD4ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS/cZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjFiNjhmYzA1LWQ5MzUtNDZhNC05OWY3LTI0OTM2NWJjZTRiOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMwOGY5ZjRhLTBiZGItNGVkMS1hYWZlLTk4NGJjNmEwODAxNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD/HcByGua4iGXu9l2gvnuA8FejO9prFQmR9DuRtl9hpqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggJSw6LUO68CgrdgEseShf7qQtjtIboVbrq51IMHhJI9KiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggs/T7koijTVQXhjJnJE59naTNq1UCGNs3HmZeV78ov4R0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQE/gCeOARmN4j3uH9MAprAJeFE4vq+7fO4osRUQQp71kxtjOfnekRRlJC3y2O+HnqyfIxWMe0D9+gNJWZB3QisU=</c2pa:manifest></metadata></svg>

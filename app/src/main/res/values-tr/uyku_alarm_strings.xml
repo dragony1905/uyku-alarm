@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Alarm motoru (bölüm A): bildirim kanalları, çalan alarm ekranı ve alarm bildirimleri. -->
+<resources>
+    <string name="uyku_al_ch_alarm">Alarmlar</string>
+    <string name="uyku_al_ch_alarm_desc">Çalan alarm; Ertele ve Kapat düğmeleriyle</string>
+    <string name="uyku_al_ch_bedtime">Yatma saati hatırlatıcısı</string>
+    <string name="uyku_al_ch_bedtime_desc">Yatma saatinden önce nazik bir hatırlatma</string>
+    <string name="uyku_al_ch_info">Ertelenen ve kaçırılan alarmlar</string>
+    <string name="uyku_al_ch_info_desc">Ertelenen ve kaçırılan alarmlar için sessiz bildirimler</string>
+
+    <string name="uyku_al_alarm">Alarm</string>
+    <string name="uyku_al_ring_text">Saat %1$s. Uyanma vakti.</string>
+    <string name="uyku_al_snooze_min">%1$d dk ertele</string>
+    <string name="uyku_al_snooze_pill">Ertele · %1$d dk</string>
+    <string name="uyku_al_snooze_cd">%1$d dakika ertele</string>
+    <string name="uyku_al_turn_off">Kapat</string>
+    <string name="uyku_al_turn_off_cd">Alarmı kapat</string>
+    <string name="uyku_al_slide_off">Kapatmak için kaydır</string>
+
+    <string name="uyku_al_snoozed_title">Ertelendi · saat %1$s</string>
+    <string name="uyku_al_snoozed_text">%1$s o saatte yeniden çalacak.</string>
+    <string name="uyku_al_dismiss">Kapat</string>
+
+    <string name="uyku_al_missed_title">Kaçırılan alarm</string>
+    <string name="uyku_al_missed_text">Saat %1$s alarmın %2$d dakika çaldı, sonra sustu.</string>
+
+    <string name="uyku_al_bed_soon">Yatma saatine %1$d dk kaldı</string>
+    <string name="uyku_al_bed_now">Yatma vakti</string>
+    <string name="uyku_al_bed_alarm_now">Şimdi uyursan saat %2$s alarmına kadar %1$s uyumuş olursun.</string>
+    <string name="uyku_al_bed_alarm_by">Saat %1$s gibi uyursan %3$s alarmına kadar %2$s uyumuş olursun.</string>
+    <string name="uyku_al_bed_goal">Hedefin %1$s.</string>
+    <string name="uyku_al_bed_goal_tonight">Bu gece %1$s uyumayı hedefle.</string>
+    <string name="uyku_al_good_night">İyi geceler</string>
+</resources>

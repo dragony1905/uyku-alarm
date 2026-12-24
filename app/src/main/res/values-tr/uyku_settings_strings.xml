@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ayarlar ekranı (SettingsActivity) -->
+<resources>
+    <string name="uyku_set_title">Ayarlar</string>
+
+    <!-- Görünüm -->
+    <string name="uyku_set_section_appearance">Görünüm</string>
+    <string name="uyku_set_theme_system">Sistem</string>
+    <string name="uyku_set_theme_light">Açık</string>
+    <string name="uyku_set_theme_dark">Koyu</string>
+    <string name="uyku_set_theme_black">Düz siyah</string>
+    <string name="uyku_set_theme_white">Düz beyaz</string>
+    <string name="uyku_set_accent">Renk</string>
+    <string name="uyku_set_accent_night">Gece</string>
+    <string name="uyku_set_accent_ocean">Okyanus</string>
+    <string name="uyku_set_accent_teal">Turkuaz</string>
+    <string name="uyku_set_accent_lavender">Lavanta</string>
+    <string name="uyku_set_accent_rose">Gül</string>
+    <string name="uyku_set_accent_sunset">Gün batımı</string>
+
+    <!-- Alarm -->
+    <string name="uyku_set_section_alarm">Alarm</string>
+    <string name="uyku_set_fade">Yumuşak uyanış</string>
+    <string name="uyku_set_fade_sub">Ses kısık başlar ve bu süre içinde yavaşça yükselir</string>
+    <string name="uyku_set_seconds">%1$d sn</string>
+    <string name="uyku_set_snooze">Erteleme süresi</string>
+    <string name="uyku_set_snooze_sub">Ertelediğinde alarm bu kadar sonra tekrar çalar</string>
+    <string name="uyku_set_sound">Alarm sesi</string>
+    <string name="uyku_set_sound_default">Varsayılan alarm sesi</string>
+    <string name="uyku_set_auto_stop">Otomatik sustur</string>
+    <string name="uyku_set_auto_stop_sub">Kapatılmayan alarm bu süreden sonra susar</string>
+    <string name="uyku_set_end_session">Alarmı kapatınca uykum bitsin</string>
+    <string name="uyku_set_end_session_sub">İyi geceler dediysen o gece geçmişine kaydedilir</string>
+
+    <!-- Yatma vakti -->
+    <string name="uyku_set_section_bedtime">Yatma vakti</string>
+    <string name="uyku_set_bedtime_on">Yatma vakti hatırlatıcısı</string>
+    <string name="uyku_set_bedtime_on_sub">Uykuya hazırlanman için nazik bir hatırlatma</string>
+    <string name="uyku_set_bedtime">Yatma saati</string>
+    <string name="uyku_set_days">Günler</string>
+    <string name="uyku_set_days_min">En az bir gün seçili kalmalı</string>
+    <string name="uyku_set_before">Hatırlat</string>
+    <string name="uyku_set_before_at">Yatma saatinde</string>
+    <string name="uyku_set_before_min">%1$d dk önce</string>
+    <string name="uyku_set_before_hour">1 saat önce</string>
+    <string name="uyku_set_goal">Uyku hedefi</string>
+    <string name="uyku_set_goal_sub">Her gece ne kadar uyumak istediğin</string>
+
+    <!-- İzinler -->
+    <string name="uyku_set_section_permissions">Alarmlar mutlaka çalsın</string>
+    <string name="uyku_set_notifications">Bildirimler</string>
+    <string name="uyku_set_notifications_sub">Alarmlar ve yatma vakti hatırlatmaları için gerekli</string>
+    <string name="uyku_set_exact">Tam zamanlı alarmlar</string>
+    <string name="uyku_set_exact_sub">Alarmların tam dakikasında çalmasını sağlar</string>
+    <string name="uyku_set_fullscreen">Tam ekran alarm</string>
+    <string name="uyku_set_fullscreen_sub">Alarmı kilit ekranının üstünde gösterir</string>
+    <string name="uyku_set_allowed">İzin verildi</string>
+    <string name="uyku_set_not_allowed">İzin yok</string>
+    <string name="uyku_set_permissions_note">Bunlardan biri kapalıysa alarm geç çalabilir ya da ekranda görünmeyebilir.</string>
+
+    <!-- Dil -->
+    <string name="uyku_set_section_language">Dil</string>
+    <string name="uyku_set_lang_system">Sistem</string>
+
+    <!-- Veriler -->
+    <string name="uyku_set_section_data">Veriler</string>
+    <string name="uyku_set_reset">Uyku geçmişini sil</string>
+    <string name="uyku_set_data_local">Tüm veriler sadece bu telefonda kalır.</string>
+    <string name="uyku_set_reset_title">Uyku geçmişi silinsin mi?</string>
+    <string name="uyku_set_reset_message">Kaydedilen tüm geceler silinecek. Alarmların ve ayarların kalır. Bu işlem geri alınamaz.</string>
+    <string name="uyku_set_cancel">Vazgeç</string>
+    <string name="uyku_set_delete">Sil</string>
+    <string name="uyku_set_reset_done">Uyku geçmişi silindi</string>
+
+    <!-- Hakkında -->
+    <string name="uyku_set_section_about">Hakkında</string>
+    <string name="uyku_set_version">Sürüm</string>
+    <string name="uyku_set_source">GitHub\'da kaynak kod</string>
+    <string name="uyku_set_source_sub">Ücretsiz ve açık kaynak</string>
+    <string name="uyku_set_open_failed">Bu ekran açılamadı</string>
+</resources>

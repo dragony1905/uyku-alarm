@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sleep history: blobs behind, range control, glass chart card, three stat tiles, the list
+     of nights and a floating glass + button. Backgrounds and rows are set up in HistoryActivity. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/uyku_hist_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.dragony.uykualarm.ui.UykuBlobsView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/uyku_hist_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/uyku_hist_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="120dp">
+
+            <ImageView
+                android:id="@+id/uyku_hist_back"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:clickable="true"
+                android:contentDescription="@string/uyku_back"
+                android:focusable="true"
+                android:padding="10dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/uyku_ic_back"
+                app:tint="?attr/uyku_textPrimary" />
+
+            <TextView
+                android:id="@+id/uyku_hist_title"
+                style="@style/Uyku.Text.LargeTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="14dp"
+                android:accessibilityHeading="true"
+                android:text="@string/uyku_hist_title" />
+
+            <com.dragony.uykualarm.ui.UykuSegmentedControl
+                android:id="@+id/uyku_hist_range"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="20dp" />
+
+            <!-- Chart card -->
+            <LinearLayout
+                android:id="@+id/uyku_hist_chart_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical"
+                android:paddingStart="16dp"
+                android:paddingTop="16dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="12dp">
+
+                <TextView
+                    style="@style/Uyku.Text.Section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="2dp"
+                    android:accessibilityHeading="true"
+                    android:text="@string/uyku_hist_chart_title" />
+
+                <com.dragony.uykualarm.ui.UykuSleepChart
+                    android:id="@+id/uyku_hist_chart"
+                    android:layout_width="match_parent"
+                    android:layout_height="190dp"
+                    android:layout_marginTop="10dp" />
+            </LinearLayout>
+
+            <!-- Stats -->
+            <LinearLayout
+                android:id="@+id/uyku_hist_stats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/uyku_hist_tile_avg"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:focusable="true"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <ImageView
+                        android:id="@+id/uyku_hist_tile_avg_icon"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:importantForAccessibility="no"
+                        android:padding="5dp"
+                        android:src="@drawable/uyku_ic_clock" />
+
+                    <TextView
+                        android:id="@+id/uyku_hist_stat_avg"
+                        style="@style/Uyku.Text.Counter"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:maxLines="1"
+                        android:textSize="17sp" />
+
+                    <TextView
+                        style="@style/Uyku.Text.Muted"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:textSize="12sp"
+                        android:text="@string/uyku_hist_stat_avg" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/uyku_hist_tile_bed"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:focusable="true"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <ImageView
+                        android:id="@+id/uyku_hist_tile_bed_icon"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:importantForAccessibility="no"
+                        android:padding="5dp"
+                        android:src="@drawable/uyku_ic_moon" />
+
+                    <TextView
+                        android:id="@+id/uyku_hist_stat_bed"
+                        style="@style/Uyku.Text.Counter"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:maxLines="1"
+                        android:textSize="17sp" />
+
+                    <TextView
+                        style="@style/Uyku.Text.Muted"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:textSize="12sp"
+                        android:text="@string/uyku_hist_stat_bed" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/uyku_hist_tile_wake"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:focusable="true"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <ImageView
+                        android:id="@+id/uyku_hist_tile_wake_icon"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:importantForAccessibility="no"
+                        android:padding="5dp"
+                        android:src="@drawable/uyku_ic_sun" />
+
+                    <TextView
+                        android:id="@+id/uyku_hist_stat_wake"
+                        style="@style/Uyku.Text.Counter"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:maxLines="1"
+                        android:textSize="17sp" />
+
+                    <TextView
+                        style="@style/Uyku.Text.Muted"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:textSize="12sp"
+                        android:text="@string/uyku_hist_stat_wake" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/uyku_hist_goal_line"
+                style="@style/Uyku.Text.Muted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="12dp" />
+
+            <!-- Nights -->
+            <TextView
+                style="@style/Uyku.Text.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="26dp"
+                android:layout_marginBottom="8dp"
+                android:accessibilityHeading="true"
+                android:text="@string/uyku_hist_section_nights" />
+
+            <LinearLayout
+                android:id="@+id/uyku_hist_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <TextView
+                android:id="@+id/uyku_hist_empty"
+                style="@style/Uyku.Text.Muted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingTop="18dp"
+                android:paddingBottom="18dp"
+                android:text="@string/uyku_hist_empty_list"
+                android:visibility="gone" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Floating glass + button -->
+    <ImageView
+        android:id="@+id/uyku_hist_add"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="20dp"
+        android:clickable="true"
+        android:contentDescription="@string/uyku_hist_add"
+        android:elevation="6dp"
+        android:focusable="true"
+        android:padding="17dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/uyku_ic_plus_line"
+        app:tint="@android:color/white" />
+
+    <!-- Undo bar (shown after a delete) -->
+    <LinearLayout
+        android:id="@+id/uyku_hist_snack"
+        android:layout_width="wrap_content"
+        android:layout_height="52dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="24dp"
+        android:accessibilityLiveRegion="polite"
+        android:elevation="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="20dp"
+        android:paddingEnd="8dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/uyku_hist_snack_text"
+            style="@style/Uyku.Text.Body"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/uyku_hist_deleted" />
+
+        <TextView
+            android:id="@+id/uyku_hist_snack_undo"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginStart="14dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="@font/inter_semibold"
+            android:gravity="center"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="@string/uyku_hist_undo"
+            android:textColor="?attr/uyku_accent"
+            android:textSize="15sp" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared strings used by several screens. -->
+<resources>
+    <string name="uyku_app_tagline">Gentle alarms, better nights</string>
+    <string name="uyku_back">Back</string>
+    <string name="uyku_selected">%1$s, selected</string>
+    <string name="uyku_on">On</string>
+    <string name="uyku_off">Off</string>
+    <string name="uyku_save">Save</string>
+    <string name="uyku_cancel">Cancel</string>
+    <string name="uyku_delete">Delete</string>
+    <string name="uyku_done">Done</string>
+
+    <string name="uyku_hours_minutes">%1$d h %2$d min</string>
+    <string name="uyku_minutes_only">%1$d min</string>
+    <string name="uyku_hours_only">%1$d h</string>
+
+    <string name="uyku_day_mon">Mon</string>
+    <string name="uyku_day_tue">Tue</string>
+    <string name="uyku_day_wed">Wed</string>
+    <string name="uyku_day_thu">Thu</string>
+    <string name="uyku_day_fri">Fri</string>
+    <string name="uyku_day_sat">Sat</string>
+    <string name="uyku_day_sun">Sun</string>
+    <string name="uyku_days_every">Every day</string>
+    <string name="uyku_days_weekdays">Weekdays</string>
+    <string name="uyku_days_weekend">Weekends</string>
+    <string name="uyku_days_once">Once</string>
+
+    <string name="uyku_quality_bad">Bad</string>
+    <string name="uyku_quality_okay">Okay</string>
+    <string name="uyku_quality_good">Good</string>
+</resources>

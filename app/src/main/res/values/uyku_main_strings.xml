@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main screen and alarm editor. -->
+<resources>
+    <string name="uyku_main_title">Sleep</string>
+    <string name="uyku_main_open_settings">Settings</string>
+    <string name="uyku_main_open_history">Sleep history</string>
+
+    <string name="uyku_main_next">Next alarm</string>
+    <string name="uyku_main_next_none">No alarm set</string>
+    <string name="uyku_main_next_none_sub">Tap + to add one</string>
+    <string name="uyku_main_in">in %1$s</string>
+    <string name="uyku_main_in_day">%1$s · in %2$s</string>
+    <string name="uyku_main_snoozed">Snoozed until %1$s</string>
+
+    <string name="uyku_main_tonight">Tonight</string>
+    <string name="uyku_main_goal_with_alarm">Go to bed by %1$s to sleep %2$s before your %3$s alarm.</string>
+    <string name="uyku_main_goal_plain">Your goal is %1$s of sleep.</string>
+    <string name="uyku_main_goal_late">It\'s already late for your %1$s goal. Every minute of rest still counts.</string>
+    <string name="uyku_main_bedtime_on">Bedtime reminder %1$s</string>
+    <string name="uyku_main_goodnight">Good night</string>
+    <string name="uyku_main_awake">I\'m awake</string>
+    <string name="uyku_main_sleeping">Sleeping since %1$s</string>
+    <string name="uyku_main_sleeping_for">%1$s so far</string>
+    <string name="uyku_main_cancel_session">Cancel</string>
+    <string name="uyku_main_saved_night">Saved: %1$s of sleep</string>
+    <string name="uyku_main_too_short">Too short to save as a night</string>
+    <string name="uyku_main_session_cancelled">Sleep not recorded</string>
+
+    <string name="uyku_main_alarms">Alarms</string>
+    <string name="uyku_main_empty">No alarms yet. Add one and choose how gently it wakes you.</string>
+    <string name="uyku_main_add">Add alarm</string>
+    <string name="uyku_main_alarm_desc">Alarm %1$s, %2$s, %3$s</string>
+
+    <string name="uyku_main_week">Last 7 nights</string>
+    <string name="uyku_main_week_avg">Average %1$s</string>
+    <string name="uyku_main_see_all">See all</string>
+    <string name="uyku_main_chart_empty">Tap Good night at bedtime to start tracking</string>
+    <string name="uyku_main_goal_label">Goal</string>
+
+    <string name="uyku_main_warn_title">Alarms may not ring</string>
+    <string name="uyku_main_warn_notif">Allow notifications so alarms can ring.</string>
+    <string name="uyku_main_warn_exact">Allow alarms and reminders so alarms ring on time.</string>
+    <string name="uyku_main_warn_full">Allow full-screen alarms to see them on the lock screen.</string>
+    <string name="uyku_main_warn_fix">Allow</string>
+
+    <!-- Alarm editor -->
+    <string name="uyku_edit_new">New alarm</string>
+    <string name="uyku_edit_title">Edit alarm</string>
+    <string name="uyku_edit_rings_in">Rings in %1$s</string>
+    <string name="uyku_edit_repeat">Repeat</string>
+    <string name="uyku_edit_label">Label</string>
+    <string name="uyku_edit_label_hint">e.g. Work, Gym</string>
+    <string name="uyku_edit_label_none">None</string>
+    <string name="uyku_edit_gentle">Gentle wake-up</string>
+    <string name="uyku_edit_gentle_sub">Volume rises slowly over %1$s</string>
+    <string name="uyku_edit_vibrate">Vibrate</string>
+    <string name="uyku_edit_delete">Delete alarm</string>
+    <string name="uyku_edit_deleted">Alarm deleted</string>
+    <string name="uyku_edit_saved">Alarm set for %1$s from now</string>
+    <string name="uyku_edit_seconds">%1$d s</string>
+    <string name="uyku_edit_day_on">%1$s, on</string>
+    <string name="uyku_edit_day_off">%1$s, off</string>
+</resources>

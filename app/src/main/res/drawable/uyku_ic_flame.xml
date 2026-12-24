@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Streak flame. Thin line icon; tint it from code. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M12,21c-3.6,0 -6,-2.5 -6,-5.8c0,-3.2 2.4,-4.9 3.4,-8.2c1.9,1.4 2.6,3.2 2.6,4.6c0.9,-0.6 1.6,-1.7 1.7,-3.1c1.9,1.7 4.3,4 4.3,6.7C18,18.5 15.6,21 12,21z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pure black / pure white surfaces: solid backgrounds, opaque cards, no blobs. -->
+<resources>
+    <color name="uyku_plain_black_window">#FF000000</color>
+    <color name="uyku_plain_black_card">#FF111113</color>
+    <color name="uyku_plain_black_stroke">#FF232327</color>
+    <color name="uyku_plain_black_pressed">#24FFFFFF</color>
+    <color name="uyku_plain_black_track">#FF1C1C1E</color>
+    <color name="uyku_plain_black_thumb">#FF3A3A3C</color>
+    <color name="uyku_plain_black_text">#FFF5F5F7</color>
+    <color name="uyku_plain_black_muted">#FF8E8E93</color>
+
+    <color name="uyku_plain_white_window">#FFFFFFFF</color>
+    <color name="uyku_plain_white_card">#FFF2F2F7</color>
+    <color name="uyku_plain_white_stroke">#FFE5E5EA</color>
+    <color name="uyku_plain_white_pressed">#14000000</color>
+    <color name="uyku_plain_white_track">#FFE3E3E8</color>
+    <color name="uyku_plain_white_thumb">#FFFFFFFF</color>
+    <color name="uyku_plain_white_text">#FF111114</color>
+    <color name="uyku_plain_white_muted">#FF6C6C70</color>
+
+    <color name="uyku_transparent">#00000000</color>
+    <color name="uyku_white">#FFFFFFFF</color>
+</resources>

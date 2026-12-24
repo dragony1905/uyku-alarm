@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- indigo to violet night sky -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108"
+                android:startColor="#FF4F46E5"
+                android:endColor="#FF8B5CF6" />
+        </aapt:attr>
+    </path>
+    <!-- soft glass highlight in the upper left -->
+    <path
+        android:fillColor="#1AFFFFFF"
+        android:pathData="M0,0h108v40C76,30 34,52 0,44z" />
+    <!-- a few faint background stars -->
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M30,30m-1.4,0a1.4,1.4 0 1,0 2.8,0a1.4,1.4 0 1,0 -2.8,0" />
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M80,78m-1.2,0a1.2,1.2 0 1,0 2.4,0a1.2,1.2 0 1,0 -2.4,0" />
+    <path
+        android:fillColor="#2EFFFFFF"
+        android:pathData="M27,74m-1,0a1,1 0 1,0 2,0a1,1 0 1,0 -2,0" />
+</vector>

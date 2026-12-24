@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Alarm engine (part A): notification channels, the ringing screen and alarm notifications. -->
+<resources>
+    <string name="uyku_al_ch_alarm">Alarms</string>
+    <string name="uyku_al_ch_alarm_desc">The ringing alarm, with Snooze and Turn off</string>
+    <string name="uyku_al_ch_bedtime">Bedtime reminder</string>
+    <string name="uyku_al_ch_bedtime_desc">A gentle nudge before your bedtime</string>
+    <string name="uyku_al_ch_info">Snoozed and missed alarms</string>
+    <string name="uyku_al_ch_info_desc">Quiet notes about snoozed and missed alarms</string>
+
+    <string name="uyku_al_alarm">Alarm</string>
+    <string name="uyku_al_ring_text">It\'s %1$s. Time to wake up.</string>
+    <string name="uyku_al_snooze_min">Snooze %1$d min</string>
+    <string name="uyku_al_snooze_pill">Snooze · %1$d min</string>
+    <string name="uyku_al_snooze_cd">Snooze for %1$d minutes</string>
+    <string name="uyku_al_turn_off">Turn off</string>
+    <string name="uyku_al_turn_off_cd">Turn off the alarm</string>
+    <string name="uyku_al_slide_off">Slide to turn off</string>
+
+    <string name="uyku_al_snoozed_title">Snoozed until %1$s</string>
+    <string name="uyku_al_snoozed_text">%1$s will ring again then.</string>
+    <string name="uyku_al_dismiss">Dismiss</string>
+
+    <string name="uyku_al_missed_title">Missed alarm</string>
+    <string name="uyku_al_missed_text">Your %1$s alarm rang for %2$d min and then went quiet.</string>
+
+    <string name="uyku_al_bed_soon">Bedtime in %1$d min</string>
+    <string name="uyku_al_bed_now">Time for bed</string>
+    <string name="uyku_al_bed_alarm_now">Sleep now to get %1$s before your %2$s alarm.</string>
+    <string name="uyku_al_bed_alarm_by">Sleep by %1$s to get %2$s before your %3$s alarm.</string>
+    <string name="uyku_al_bed_goal">Your goal is %1$s.</string>
+    <string name="uyku_al_bed_goal_tonight">Aim for %1$s of sleep tonight.</string>
+    <string name="uyku_al_good_night">Good night</string>
+</resources>

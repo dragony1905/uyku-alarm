@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Uyku light palette. Night values live in values-night/uyku_colors.xml. -->
+<resources>
+    <color name="uyku_bg_top">#FFF5F7FC</color>
+    <color name="uyku_bg_bottom">#FFE8ECF5</color>
+    <color name="uyku_glass_fill">#8CFFFFFF</color>
+    <color name="uyku_glass_stroke">#B3FFFFFF</color>
+    <color name="uyku_glass_sheen">#73FFFFFF</color>
+    <color name="uyku_glass_pressed">#14000000</color>
+    <color name="uyku_track_fill">#12000000</color>
+    <color name="uyku_thumb_fill">#FFFFFFFF</color>
+    <color name="uyku_text_primary">#FF0B0C12</color>
+    <color name="uyku_text_muted">#FF676C7B</color>
+    <color name="uyku_surface">#FFF5F7FC</color>
+    <color name="uyku_on_surface">#FF0B0C12</color>
+
+    <color name="uyku_acc_night">#FF6366F1</color>
+    <color name="uyku_acc_night_2">#FF8B5CF6</color>
+    <color name="uyku_acc_night_blob_1">#596366F1</color>
+    <color name="uyku_acc_night_blob_2">#598B5CF6</color>
+    <color name="uyku_acc_night_blob_3">#5938BDF8</color>
+    <color name="uyku_acc_night_blob_4">#59C084FC</color>
+    <color name="uyku_acc_ocean">#FF2563EB</color>
+    <color name="uyku_acc_ocean_2">#FF06B6D4</color>
+    <color name="uyku_acc_ocean_blob_1">#592563EB</color>
+    <color name="uyku_acc_ocean_blob_2">#5906B6D4</color>
+    <color name="uyku_acc_ocean_blob_3">#59818CF8</color>
+    <color name="uyku_acc_ocean_blob_4">#5938BDF8</color>
+    <color name="uyku_acc_teal">#FF0D9488</color>
+    <color name="uyku_acc_teal_2">#FF34D399</color>
+    <color name="uyku_acc_teal_blob_1">#590D9488</color>
+    <color name="uyku_acc_teal_blob_2">#5934D399</color>
+    <color name="uyku_acc_teal_blob_3">#5922D3EE</color>
+    <color name="uyku_acc_teal_blob_4">#59A3E635</color>
+    <color name="uyku_acc_lavender">#FF7C3AED</color>
+    <color name="uyku_acc_lavender_2">#FFEC4899</color>
+    <color name="uyku_acc_lavender_blob_1">#597C3AED</color>
+    <color name="uyku_acc_lavender_blob_2">#59EC4899</color>
+    <color name="uyku_acc_lavender_blob_3">#596366F1</color>
+    <color name="uyku_acc_lavender_blob_4">#59C084FC</color>
+    <color name="uyku_acc_rose">#FFE11D48</color>
+    <color name="uyku_acc_rose_2">#FFF472B6</color>
+    <color name="uyku_acc_rose_blob_1">#59E11D48</color>
+    <color name="uyku_acc_rose_blob_2">#59F472B6</color>
+    <color name="uyku_acc_rose_blob_3">#59FB923C</color>
+    <color name="uyku_acc_rose_blob_4">#59A855F7</color>
+    <color name="uyku_acc_sunset">#FFEA580C</color>
+    <color name="uyku_acc_sunset_2">#FFF59E0B</color>
+    <color name="uyku_acc_sunset_blob_1">#59EA580C</color>
+    <color name="uyku_acc_sunset_blob_2">#59F59E0B</color>
+    <color name="uyku_acc_sunset_blob_3">#59EF4444</color>
+    <color name="uyku_acc_sunset_blob_4">#59F472B6</color>
+</resources>

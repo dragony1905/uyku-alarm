@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uyku_app_tagline">Yumuşak alarmlar, daha iyi geceler</string>
+    <string name="uyku_back">Geri</string>
+    <string name="uyku_selected">%1$s, seçili</string>
+    <string name="uyku_on">Açık</string>
+    <string name="uyku_off">Kapalı</string>
+    <string name="uyku_save">Kaydet</string>
+    <string name="uyku_cancel">Vazgeç</string>
+    <string name="uyku_delete">Sil</string>
+    <string name="uyku_done">Tamam</string>
+
+    <string name="uyku_hours_minutes">%1$d sa %2$d dk</string>
+    <string name="uyku_minutes_only">%1$d dk</string>
+    <string name="uyku_hours_only">%1$d sa</string>
+
+    <string name="uyku_day_mon">Pzt</string>
+    <string name="uyku_day_tue">Sal</string>
+    <string name="uyku_day_wed">Çar</string>
+    <string name="uyku_day_thu">Per</string>
+    <string name="uyku_day_fri">Cum</string>
+    <string name="uyku_day_sat">Cmt</string>
+    <string name="uyku_day_sun">Paz</string>
+    <string name="uyku_days_every">Her gün</string>
+    <string name="uyku_days_weekdays">Hafta içi</string>
+    <string name="uyku_days_weekend">Hafta sonu</string>
+    <string name="uyku_days_once">Bir kez</string>
+
+    <string name="uyku_quality_bad">Kötü</string>
+    <string name="uyku_quality_okay">İdare eder</string>
+    <string name="uyku_quality_good">İyi</string>
+</resources>

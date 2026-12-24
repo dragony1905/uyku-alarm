@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sleep history screen and night editor (part C). -->
+<resources>
+    <string name="uyku_hist_title">Sleep history</string>
+    <string name="uyku_hist_range_7">7 days</string>
+    <string name="uyku_hist_range_30">30 days</string>
+    <string name="uyku_hist_chart_title">Sleep per night</string>
+    <string name="uyku_hist_chart_empty">No nights logged yet</string>
+    <string name="uyku_hist_goal_label">Goal %1$s</string>
+    <string name="uyku_hist_chart_desc">Sleep chart. Average %1$s. %2$s</string>
+
+    <string name="uyku_hist_stat_avg">Avg. sleep</string>
+    <string name="uyku_hist_stat_bed">Avg. bedtime</string>
+    <string name="uyku_hist_stat_wake">Avg. wake-up</string>
+    <string name="uyku_hist_stat_none">–</string>
+    <string name="uyku_hist_goal_met">Goal met on %1$d of %2$d nights</string>
+    <string name="uyku_hist_goal_none">Log a few nights to see your averages.</string>
+
+    <string name="uyku_hist_section_nights">Nights</string>
+    <string name="uyku_hist_empty_list">No nights yet. Tap + to add one.</string>
+    <string name="uyku_hist_show_more">Show more</string>
+    <string name="uyku_hist_time_range">%1$s → %2$s</string>
+    <string name="uyku_hist_row_desc">%1$s, %2$s to %3$s, %4$s</string>
+    <string name="uyku_hist_row_hint">Tap to edit, touch and hold to delete</string>
+
+    <string name="uyku_hist_add">Add night</string>
+    <string name="uyku_hist_edit_title">Edit night</string>
+    <string name="uyku_hist_wake_day">Woke up on</string>
+    <string name="uyku_hist_today">Today</string>
+    <string name="uyku_hist_yesterday">Yesterday</string>
+    <string name="uyku_hist_day_label">%1$s, %2$s</string>
+    <string name="uyku_hist_bedtime">Bedtime</string>
+    <string name="uyku_hist_wake">Wake-up</string>
+    <string name="uyku_hist_quality">Quality</string>
+    <string name="uyku_hist_quality_none">–</string>
+    <string name="uyku_hist_duration_preview">Sleep: %1$s</string>
+    <string name="uyku_hist_delete_night">Delete night</string>
+
+    <string name="uyku_hist_too_short">A night must be at least 10 minutes.</string>
+    <string name="uyku_hist_too_long">A night can\'t be longer than 20 hours.</string>
+    <string name="uyku_hist_in_future">The wake-up time can\'t be in the future.</string>
+
+    <string name="uyku_hist_delete_title">Delete this night?</string>
+    <string name="uyku_hist_deleted">Night deleted</string>
+    <string name="uyku_hist_undo">Undo</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Uyku theme attributes. Set by Theme.Uyku and changed by the ThemeOverlay.Uyku.* overlays. -->
+<resources>
+    <attr name="uyku_glassFill" format="color|reference" />
+    <attr name="uyku_glassStroke" format="color|reference" />
+    <attr name="uyku_glassSheen" format="color|reference" />
+    <attr name="uyku_glassPressed" format="color|reference" />
+    <attr name="uyku_trackFill" format="color|reference" />
+    <attr name="uyku_thumbFill" format="color|reference" />
+    <attr name="uyku_textPrimary" format="color|reference" />
+    <attr name="uyku_textMuted" format="color|reference" />
+    <attr name="uyku_accent" format="color|reference" />
+    <attr name="uyku_accent2" format="color|reference" />
+    <attr name="uyku_blob1" format="color|reference" />
+    <attr name="uyku_blob2" format="color|reference" />
+    <attr name="uyku_blob3" format="color|reference" />
+    <attr name="uyku_blob4" format="color|reference" />
+    <attr name="uyku_showBlobs" format="boolean" />
+</resources>

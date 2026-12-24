@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Uyku night palette (overrides values/uyku_colors.xml). -->
+<resources>
+    <color name="uyku_bg_top">#FF0C0E16</color>
+    <color name="uyku_bg_bottom">#FF05060A</color>
+    <color name="uyku_glass_fill">#1FFFFFFF</color>
+    <color name="uyku_glass_stroke">#2EFFFFFF</color>
+    <color name="uyku_glass_sheen">#26FFFFFF</color>
+    <color name="uyku_glass_pressed">#1FFFFFFF</color>
+    <color name="uyku_track_fill">#1AFFFFFF</color>
+    <color name="uyku_thumb_fill">#FF3A3B42</color>
+    <color name="uyku_text_primary">#FFF5F6FA</color>
+    <color name="uyku_text_muted">#FF9EA2B0</color>
+    <color name="uyku_surface">#FF0C0E16</color>
+    <color name="uyku_on_surface">#FFF5F6FA</color>
+
+    <color name="uyku_acc_night_blob_1">#666366F1</color>
+    <color name="uyku_acc_night_blob_2">#668B5CF6</color>
+    <color name="uyku_acc_night_blob_3">#6638BDF8</color>
+    <color name="uyku_acc_night_blob_4">#66C084FC</color>
+    <color name="uyku_acc_ocean_blob_1">#662563EB</color>
+    <color name="uyku_acc_ocean_blob_2">#6606B6D4</color>
+    <color name="uyku_acc_ocean_blob_3">#66818CF8</color>
+    <color name="uyku_acc_ocean_blob_4">#6638BDF8</color>
+    <color name="uyku_acc_teal_blob_1">#660D9488</color>
+    <color name="uyku_acc_teal_blob_2">#6634D399</color>
+    <color name="uyku_acc_teal_blob_3">#6622D3EE</color>
+    <color name="uyku_acc_teal_blob_4">#66A3E635</color>
+    <color name="uyku_acc_lavender_blob_1">#667C3AED</color>
+    <color name="uyku_acc_lavender_blob_2">#66EC4899</color>
+    <color name="uyku_acc_lavender_blob_3">#666366F1</color>
+    <color name="uyku_acc_lavender_blob_4">#66C084FC</color>
+    <color name="uyku_acc_rose_blob_1">#66E11D48</color>
+    <color name="uyku_acc_rose_blob_2">#66F472B6</color>
+    <color name="uyku_acc_rose_blob_3">#66FB923C</color>
+    <color name="uyku_acc_rose_blob_4">#66A855F7</color>
+    <color name="uyku_acc_sunset_blob_1">#66EA580C</color>
+    <color name="uyku_acc_sunset_blob_2">#66F59E0B</color>
+    <color name="uyku_acc_sunset_blob_3">#66EF4444</color>
+    <color name="uyku_acc_sunset_blob_4">#66F472B6</color>
+</resources>

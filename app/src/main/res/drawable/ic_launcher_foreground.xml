@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- everything stays inside the 66dp safe circle (centre 54,54, radius 33) -->
+    <!-- gentle alarm waves around the lower right edge of the moon -->
+    <path
+        android:pathData="M75.13,63.72A26,26 0 0,1 64.91,78.30"
+        android:strokeColor="#8CFFFFFF"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M78.10,70.10A31,31 0 0,1 67.78,82.39"
+        android:strokeColor="#4DFFFFFF"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round" />
+    <!-- crescent moon -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M47.95,36.10A21,21 0 1,0 70.61,61.02A17,17 0 0,1 47.95,36.10Z" />
+    <!-- sparkle star in the moon's hollow -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M70,29Q71.2,35.8 78,37Q71.2,38.2 70,45Q68.8,38.2 62,37Q68.8,35.8 70,29Z" />
+    <!-- small dot star -->
+    <path
+        android:fillColor="#D9FFFFFF"
+        android:pathData="M79,47m-1.8,0a1.8,1.8 0 1,0 3.6,0a1.8,1.8 0 1,0 -3.6,0" />
+</vector>

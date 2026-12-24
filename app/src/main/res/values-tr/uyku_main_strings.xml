@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uyku_main_title">Uyku</string>
+    <string name="uyku_main_open_settings">Ayarlar</string>
+    <string name="uyku_main_open_history">Uyku geçmişi</string>
+
+    <string name="uyku_main_next">Sonraki alarm</string>
+    <string name="uyku_main_next_none">Kurulu alarm yok</string>
+    <string name="uyku_main_next_none_sub">Eklemek için + düğmesine dokun</string>
+    <string name="uyku_main_in">%1$s sonra</string>
+    <string name="uyku_main_in_day">%1$s · %2$s sonra</string>
+    <string name="uyku_main_snoozed">%1$s saatine ertelendi</string>
+
+    <string name="uyku_main_tonight">Bu gece</string>
+    <string name="uyku_main_goal_with_alarm">%3$s alarmından önce %2$s uyumak için en geç %1$s gibi yat.</string>
+    <string name="uyku_main_goal_plain">Hedefin gecede %1$s uyku.</string>
+    <string name="uyku_main_goal_late">%1$s hedefi için biraz geç oldu. Yine de her dakika dinlenme işe yarar.</string>
+    <string name="uyku_main_bedtime_on">Yatma saati hatırlatıcısı %1$s</string>
+    <string name="uyku_main_goodnight">İyi geceler</string>
+    <string name="uyku_main_awake">Uyandım</string>
+    <string name="uyku_main_sleeping">Uyku başladı: %1$s</string>
+    <string name="uyku_main_sleeping_for">Şu ana kadar %1$s</string>
+    <string name="uyku_main_cancel_session">Vazgeç</string>
+    <string name="uyku_main_saved_night">Kaydedildi: %1$s uyku</string>
+    <string name="uyku_main_too_short">Gece olarak kaydetmek için çok kısa</string>
+    <string name="uyku_main_session_cancelled">Uyku kaydedilmedi</string>
+
+    <string name="uyku_main_alarms">Alarmlar</string>
+    <string name="uyku_main_empty">Henüz alarm yok. Bir tane ekle ve seni ne kadar yumuşak uyandıracağını seç.</string>
+    <string name="uyku_main_add">Alarm ekle</string>
+    <string name="uyku_main_alarm_desc">Alarm %1$s, %2$s, %3$s</string>
+
+    <string name="uyku_main_week">Son 7 gece</string>
+    <string name="uyku_main_week_avg">Ortalama %1$s</string>
+    <string name="uyku_main_see_all">Tümü</string>
+    <string name="uyku_main_chart_empty">Takibe başlamak için yatarken İyi geceler\'e dokun</string>
+    <string name="uyku_main_goal_label">Hedef</string>
+
+    <string name="uyku_main_warn_title">Alarmlar çalmayabilir</string>
+    <string name="uyku_main_warn_notif">Alarmların çalabilmesi için bildirimlere izin ver.</string>
+    <string name="uyku_main_warn_exact">Alarmların tam vaktinde çalması için alarm ve hatırlatıcı iznini ver.</string>
+    <string name="uyku_main_warn_full">Alarmı kilit ekranında görmek için tam ekran izni ver.</string>
+    <string name="uyku_main_warn_fix">İzin ver</string>
+
+    <string name="uyku_edit_new">Yeni alarm</string>
+    <string name="uyku_edit_title">Alarmı düzenle</string>
+    <string name="uyku_edit_rings_in">%1$s sonra çalacak</string>
+    <string name="uyku_edit_repeat">Tekrar</string>
+    <string name="uyku_edit_label">Etiket</string>
+    <string name="uyku_edit_label_hint">ör. İş, Spor</string>
+    <string name="uyku_edit_label_none">Yok</string>
+    <string name="uyku_edit_gentle">Yumuşak uyandırma</string>
+    <string name="uyku_edit_gentle_sub">Ses %1$s boyunca yavaşça yükselir</string>
+    <string name="uyku_edit_vibrate">Titreşim</string>
+    <string name="uyku_edit_delete">Alarmı sil</string>
+    <string name="uyku_edit_deleted">Alarm silindi</string>
+    <string name="uyku_edit_saved">Alarm %1$s sonra çalacak</string>
+    <string name="uyku_edit_seconds">%1$d sn</string>
+    <string name="uyku_edit_day_on">%1$s, açık</string>
+    <string name="uyku_edit_day_off">%1$s, kapalı</string>
+</resources>

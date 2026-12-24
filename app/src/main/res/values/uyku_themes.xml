@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Uyku (Sleep &amp; Alarm) theme. Light/dark comes from values / values-night colors. At runtime
+         UykuTheme.apply() adds one accent overlay (ThemeOverlay.Uyku.Ocean ...) and, for the plain
+         modes, ThemeOverlay.Uyku.Black / .White. -->
+    <style name="Theme.Uyku" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/uyku_acc_night</item>
+        <item name="colorOnPrimary">@color/uyku_white</item>
+        <item name="colorSecondary">@color/uyku_acc_night_2</item>
+        <item name="colorOnSecondary">@color/uyku_white</item>
+        <item name="android:colorBackground">@color/uyku_surface</item>
+        <item name="colorSurface">@color/uyku_surface</item>
+        <item name="colorOnSurface">@color/uyku_on_surface</item>
+        <item name="colorOnBackground">@color/uyku_on_surface</item>
+        <item name="android:textColorPrimary">@color/uyku_text_primary</item>
+        <item name="android:textColorSecondary">@color/uyku_text_muted</item>
+        <item name="android:textColorHint">@color/uyku_text_muted</item>
+
+        <item name="uyku_glassFill">@color/uyku_glass_fill</item>
+        <item name="uyku_glassStroke">@color/uyku_glass_stroke</item>
+        <item name="uyku_glassSheen">@color/uyku_glass_sheen</item>
+        <item name="uyku_glassPressed">@color/uyku_glass_pressed</item>
+        <item name="uyku_trackFill">@color/uyku_track_fill</item>
+        <item name="uyku_thumbFill">@color/uyku_thumb_fill</item>
+        <item name="uyku_textPrimary">@color/uyku_text_primary</item>
+        <item name="uyku_textMuted">@color/uyku_text_muted</item>
+        <item name="uyku_accent">@color/uyku_acc_night</item>
+        <item name="uyku_accent2">@color/uyku_acc_night_2</item>
+        <item name="uyku_blob1">@color/uyku_acc_night_blob_1</item>
+        <item name="uyku_blob2">@color/uyku_acc_night_blob_2</item>
+        <item name="uyku_blob3">@color/uyku_acc_night_blob_3</item>
+        <item name="uyku_blob4">@color/uyku_acc_night_blob_4</item>
+        <item name="uyku_showBlobs">true</item>
+
+        <!-- Inter everywhere -->
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+
+        <!-- Edge-to-edge: soft gradient window, transparent system bars -->
+        <item name="android:windowBackground">@drawable/uyku_bg_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/uyku_light_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/uyku_light_bars</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
+    </style>
+
+    <!-- ===================== Accent overlays ===================== -->
+    <style name="ThemeOverlay.Uyku.Night" parent="">
+        <item name="colorPrimary">@color/uyku_acc_night</item>
+        <item name="colorOnPrimary">@color/uyku_white</item>
+        <item name="colorSecondary">@color/uyku_acc_night_2</item>
+        <item name="uyku_accent">@color/uyku_acc_night</item>
+        <item name="uyku_accent2">@color/uyku_acc_night_2</item>
+        <item name="uyku_blob1">@color/uyku_acc_night_blob_1</item>
+        <item name="uyku_blob2">@color/uyku_acc_night_blob_2</item>
+        <item name="uyku_blob3">@color/uyku_acc_night_blob_3</item>
+        <item name="uyku_blob4">@color/uyku_acc_night_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Uyku.Ocean" parent="">
+        <item name="colorPrimary">@color/uyku_acc_ocean</item>
+        <item name="colorOnPrimary">@color/uyku_white</item>
+        <item name="colorSecondary">@color/uyku_acc_ocean_2</item>
+        <item name="uyku_accent">@color/uyku_acc_ocean</item>
+        <item name="uyku_accent2">@color/uyku_acc_ocean_2</item>
+        <item name="uyku_blob1">@color/uyku_acc_ocean_blob_1</item>
+        <item name="uyku_blob2">@color/uyku_acc_ocean_blob_2</item>
+        <item name="uyku_blob3">@color/uyku_acc_ocean_blob_3</item>
+        <item name="uyku_blob4">@color/uyku_acc_ocean_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Uyku.Teal" parent="">
+        <item name="colorPrimary">@color/uyku_acc_teal</item>
+        <item name="colorOnPrimary">@color/uyku_white</item>
+        <item name="colorSecondary">@color/uyku_acc_teal_2</item>
+        <item name="uyku_accent">@color/uyku_acc_teal</item>
+        <item name="uyku_accent2">@color/uyku_acc_teal_2</item>
+        <item name="uyku_blob1">@color/uyku_acc_teal_blob_1</item>
+        <item name="uyku_blob2">@color/uyku_acc_teal_blob_2</item>
+        <item name="uyku_blob3">@color/uyku_acc_teal_blob_3</item>
+        <item name="uyku_blob4">@color/uyku_acc_teal_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Uyku.Lavender" parent="">
+        <item name="colorPrimary">@color/uyku_acc_lavender</item>
+        <item name="colorOnPrimary">@color/uyku_white</item>
+        <item name="colorSecondary">@color/uyku_acc_lavender_2</item>
+        <item name="uyku_accent">@color/uyku_acc_lavender</item>
+        <item name="uyku_accent2">@color/uyku_acc_lavender_2</item>
+        <item name="uyku_blob1">@color/uyku_acc_lavender_blob_1</item>
+        <item name="uyku_blob2">@color/uyku_acc_lavender_blob_2</item>
+        <item name="uyku_blob3">@color/uyku_acc_lavender_blob_3</item>
+        <item name="uyku_blob4">@color/uyku_acc_lavender_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Uyku.Rose" parent="">
+        <item name="colorPrimary">@color/uyku_acc_rose</item>
+        <item name="colorOnPrimary">@color/uyku_white</item>
+        <item name="colorSecondary">@color/uyku_acc_rose_2</item>
+        <item name="uyku_accent">@color/uyku_acc_rose</item>
+        <item name="uyku_accent2">@color/uyku_acc_rose_2</item>
+        <item name="uyku_blob1">@color/uyku_acc_rose_blob_1</item>
+        <item name="uyku_blob2">@color/uyku_acc_rose_blob_2</item>
+        <item name="uyku_blob3">@color/uyku_acc_rose_blob_3</item>
+        <item name="uyku_blob4">@color/uyku_acc_rose_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Uyku.Sunset" parent="">
+        <item name="colorPrimary">@color/uyku_acc_sunset</item>
+        <item name="colorOnPrimary">@color/uyku_white</item>
+        <item name="colorSecondary">@color/uyku_acc_sunset_2</item>
+        <item name="uyku_accent">@color/uyku_acc_sunset</item>
+        <item name="uyku_accent2">@color/uyku_acc_sunset_2</item>
+        <item name="uyku_blob1">@color/uyku_acc_sunset_blob_1</item>
+        <item name="uyku_blob2">@color/uyku_acc_sunset_blob_2</item>
+        <item name="uyku_blob3">@color/uyku_acc_sunset_blob_3</item>
+        <item name="uyku_blob4">@color/uyku_acc_sunset_blob_4</item>
+    </style>
+
+    <!-- Pure black: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Uyku.Black" parent="">
+        <item name="android:windowBackground">@color/uyku_plain_black_window</item>
+        <item name="android:colorBackground">@color/uyku_plain_black_window</item>
+        <item name="colorSurface">@color/uyku_plain_black_window</item>
+        <item name="colorOnSurface">@color/uyku_plain_black_text</item>
+        <item name="colorOnBackground">@color/uyku_plain_black_text</item>
+        <item name="android:textColorPrimary">@color/uyku_plain_black_text</item>
+        <item name="android:textColorSecondary">@color/uyku_plain_black_muted</item>
+        <item name="android:textColorHint">@color/uyku_plain_black_muted</item>
+        <item name="uyku_glassFill">@color/uyku_plain_black_card</item>
+        <item name="uyku_glassStroke">@color/uyku_plain_black_stroke</item>
+        <item name="uyku_glassSheen">@color/uyku_transparent</item>
+        <item name="uyku_glassPressed">@color/uyku_plain_black_pressed</item>
+        <item name="uyku_trackFill">@color/uyku_plain_black_track</item>
+        <item name="uyku_thumbFill">@color/uyku_plain_black_thumb</item>
+        <item name="uyku_textPrimary">@color/uyku_plain_black_text</item>
+        <item name="uyku_textMuted">@color/uyku_plain_black_muted</item>
+        <item name="uyku_blob1">@color/uyku_transparent</item>
+        <item name="uyku_blob2">@color/uyku_transparent</item>
+        <item name="uyku_blob3">@color/uyku_transparent</item>
+        <item name="uyku_blob4">@color/uyku_transparent</item>
+        <item name="uyku_showBlobs">false</item>
+    </style>
+
+    <!-- Pure white: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Uyku.White" parent="">
+        <item name="android:windowBackground">@color/uyku_plain_white_window</item>
+        <item name="android:colorBackground">@color/uyku_plain_white_window</item>
+        <item name="colorSurface">@color/uyku_plain_white_window</item>
+        <item name="colorOnSurface">@color/uyku_plain_white_text</item>
+        <item name="colorOnBackground">@color/uyku_plain_white_text</item>
+        <item name="android:textColorPrimary">@color/uyku_plain_white_text</item>
+        <item name="android:textColorSecondary">@color/uyku_plain_white_muted</item>
+        <item name="android:textColorHint">@color/uyku_plain_white_muted</item>
+        <item name="uyku_glassFill">@color/uyku_plain_white_card</item>
+        <item name="uyku_glassStroke">@color/uyku_plain_white_stroke</item>
+        <item name="uyku_glassSheen">@color/uyku_transparent</item>
+        <item name="uyku_glassPressed">@color/uyku_plain_white_pressed</item>
+        <item name="uyku_trackFill">@color/uyku_plain_white_track</item>
+        <item name="uyku_thumbFill">@color/uyku_plain_white_thumb</item>
+        <item name="uyku_textPrimary">@color/uyku_plain_white_text</item>
+        <item name="uyku_textMuted">@color/uyku_plain_white_muted</item>
+        <item name="uyku_blob1">@color/uyku_transparent</item>
+        <item name="uyku_blob2">@color/uyku_transparent</item>
+        <item name="uyku_blob3">@color/uyku_transparent</item>
+        <item name="uyku_blob4">@color/uyku_transparent</item>
+        <item name="uyku_showBlobs">false</item>
+    </style>
+
+    <!-- ===================== Text styles (Inter) ===================== -->
+    <style name="Uyku.Text" parent="">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">?attr/uyku_textPrimary</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="Uyku.Text.LargeTitle">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="Uyku.Text.Section">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">?attr/uyku_textMuted</item>
+    </style>
+    <style name="Uyku.Text.Title">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    <style name="Uyku.Text.Body">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="Uyku.Text.Muted">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">?attr/uyku_textMuted</item>
+    </style>
+    <style name="Uyku.Text.Counter">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <!-- Glass card container; the background is set from code (UykuGlass.card) -->
+    <style name="Uyku.Card" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">18dp</item>
+    </style>
+
+</resources>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One row of a grouped settings card: icon tile, title (+ subtitle), trailing control.
+     The trailing value, chevron and switch start hidden; SettingsActivity shows the one it needs. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:minHeight="58dp"
+    android:orientation="horizontal"
+    android:paddingStart="14dp"
+    android:paddingTop="11dp"
+    android:paddingEnd="14dp"
+    android:paddingBottom="11dp">
+
+    <FrameLayout
+        android:id="@+id/uyku_set_row_tile"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:importantForAccessibility="no">
+
+        <ImageView
+            android:id="@+id/uyku_set_row_icon"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="10dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/uyku_set_row_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter_medium"
+            android:includeFontPadding="false"
+            android:textColor="?attr/uyku_textPrimary"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/uyku_set_row_subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/inter_regular"
+            android:includeFontPadding="false"
+            android:lineSpacingExtra="2dp"
+            android:textColor="?attr/uyku_textMuted"
+            android:textSize="13sp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/uyku_set_row_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/inter_regular"
+        android:includeFontPadding="false"
+        android:textColor="?attr/uyku_textMuted"
+        android:textSize="15sp"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/uyku_set_row_chevron"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginStart="6dp"
+        android:alpha="0.7"
+        android:importantForAccessibility="no"
+        android:src="@drawable/uyku_ic_chevron_right"
+        android:visibility="gone"
+        app:tint="?attr/uyku_textMuted" />
+
+    <com.dragony.uykualarm.ui.UykuSwitch
+        android:id="@+id/uyku_set_row_switch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone" />
+</LinearLayout>
