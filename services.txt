@@ -1,0 +1,21 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{b17d5a4 u0 com.dragony.uykualarm/.alarm.UykuRingService}
+    intent={cmp=com.dragony.uykualarm/.alarm.UykuRingService}
+    packageName=com.dragony.uykualarm
+    processName=com.dragony.uykualarm
+    baseDir=/data/app/~~K1gGfFQHtA3ntBR-0OF5OA==/com.dragony.uykualarm-j_OUfRuwlLLfqrFV1RqO8w==/base.apk
+    dataDir=/data/user/0/com.dragony.uykualarm
+    app=ProcessRecord{8c7b768 6050:com.dragony.uykualarm/u0a192}
+    mAllowWhileInUsePermissionInFgsReason=DENIED
+    allowUiJobScheduling=false
+    recentCallingPackage=com.dragony.uykualarm
+    recentCallingUid=10192
+    allowStartForeground=ALARM_MANAGER_ALARM_CLOCK
+    startForegroundCount=1
+    infoAllowStartForeground=[callingPackage: com.dragony.uykualarm; callingUid: 10192; uidState: RCVR; uidBFSL: n/a; intent: Intent { cmp=com.dragony.uykualarm/.alarm.UykuRingService (has extras) }; code:ALARM_MANAGER_ALARM_CLOCK; tempAllowListReason:<b1c1d99 com.dragony.uykualarm.FIRE/u0,reasonCode:ALARM_MANAGER_ALARM_CLOCK,duration:10000,callingUid:10192>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+    isForeground=true foregroundId=4711 types=00000002 foregroundNoti=Notification(channel=uyku_alarm shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0xea color=0xff6366f1 category=alarm actions=2 vis=PUBLIC)
+    createTime=-29s814ms startingBgTimeout=--
+    lastActivity=-29s811ms restartTime=-29s811ms createdFromFg=false
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=1
+ startCommandResult=2

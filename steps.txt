@@ -1,0 +1,93 @@
+Starting: Intent { cmp=com.dragony.uykualarm/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.uykualarm/.ui.MainActivity
+TotalTime: 4557
+WaitTime: 4561
+Complete
+emulator time 02:36 (1798166194)
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="alarms">[{&quot;id&quot;: 1, &quot;h&quot;: 2, &quot;m&quot;: 43, &quot;d&quot;: 0, &quot;l&quot;: &quot;Test&quot;, &quot;e&quot;: true, &quot;g&quot;: true, &quot;v&quot;: true, &quot;s&quot;: 0}, {&quot;id&quot;: 2, &quot;h&quot;: 7, &quot;m&quot;: 0, &quot;d&quot;: 31, &quot;l&quot;: &quot;İş&quot;, &quot;e&quot;: true, &quot;g&quot;: true, &quot;v&quot;: true, &quot;s&quot;: 0}, {&quot;id&quot;: 3, &quot;h&quot;: 9, &quot;m&quot;: 30, &quot;d&quot;: 96, &quot;l&quot;: &quot;&quot;, &quot;e&quot;: false, &quot;g&quot;: false, &quot;v&quot;: true, &quot;s&quot;: 0}]</string>
+    <string name="entries">[{&quot;id&quot;: 1798170600000, &quot;a&quot;: 1798141740000, &quot;b&quot;: 1798170600000, &quot;q&quot;: 1}, {&quot;id&quot;: 1798085220000, &quot;a&quot;: 1798056180000, &quot;b&quot;: 1798085220000, &quot;q&quot;: 3}, {&quot;id&quot;: 1798000800000, &quot;a&quot;: 1797972120000, &quot;b&quot;: 1798000800000, &quot;q&quot;: 0}, {&quot;id&quot;: 1797914220000, &quot;a&quot;: 1797894240000, &quot;b&quot;: 1797914220000, &quot;q&quot;: 3}, {&quot;id&quot;: 1797825180000, &quot;a&quot;: 1797796920000, &quot;b&quot;: 1797825180000, &quot;q&quot;: 1}, {&quot;id&quot;: 1797738240000, &quot;a&quot;: 1797711240000, &quot;b&quot;: 1797738240000, &quot;q&quot;: 3}, {&quot;id&quot;: 1797653400000, &quot;a&quot;: 1797623820000, &quot;b&quot;: 1797653400000, &quot;q&quot;: 1}, {&quot;id&quot;: 1797565740000, &quot;a&quot;: 1797536220000, &quot;b&quot;: 1797565740000, &quot;q&quot;: 1}]</string>
+    <int name="next_alarm_id" value="4" />
+    <boolean name="bedtime_on" value="true" />
+    <int name="fade_seconds" value="30" />
+</map>
+
+prefs.xml: 1 file pushed, 0 skipped. 29.9 MB/s (1734 bytes in 0.000s)
+Starting: Intent { cmp=com.dragony.uykualarm/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.uykualarm/.ui.MainActivity
+TotalTime: 2332
+WaitTime: 2339
+Complete
+Starting: Intent { cmp=com.dragony.uykualarm/.ui.HistoryActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.uykualarm/.ui.HistoryActivity
+TotalTime: 946
+WaitTime: 954
+Complete
+Starting: Intent { cmp=com.dragony.uykualarm/.ui.AlarmEditActivity (has extras) }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.uykualarm/.ui.AlarmEditActivity
+TotalTime: 235
+WaitTime: 245
+Complete
+Starting: Intent { cmp=com.dragony.uykualarm/.ui.SettingsActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.uykualarm/.ui.SettingsActivity
+TotalTime: 962
+WaitTime: 966
+Complete
+Starting: Intent { cmp=com.dragony.uykualarm/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.uykualarm/.ui.MainActivity
+TotalTime: 1731
+WaitTime: 1776
+Complete
+Starting: Intent { cmp=com.dragony.uykualarm/.ui.HistoryActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.uykualarm/.ui.HistoryActivity
+TotalTime: 837
+WaitTime: 860
+Complete
+Starting: Intent { cmp=com.dragony.uykualarm/.ui.AlarmEditActivity (has extras) }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.uykualarm/.ui.AlarmEditActivity
+TotalTime: 227
+WaitTime: 233
+Complete
+Starting: Intent { cmp=com.dragony.uykualarm/.ui.SettingsActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.uykualarm/.ui.SettingsActivity
+TotalTime: 766
+WaitTime: 777
+Complete
+Starting: Intent { cmp=com.dragony.uykualarm/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.uykualarm/.ui.MainActivity
+TotalTime: 1571
+WaitTime: 1573
+Complete
+ring seen after 288s
+Broadcasting: Intent { act=com.dragony.uykualarm.SNOOZE flg=0x400000 cmp=com.dragony.uykualarm/.alarm.UykuAlarmReceiver (has extras) }
+Broadcast completed: result=0
+Starting: Intent { cmp=com.dragony.uykualarm/.ui.MainActivity }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: com.dragony.uykualarm/.ui.MainActivity
+TotalTime: 0
+WaitTime: 4
+Complete
+    topResumedActivity=ActivityRecord{83f6005 u0 com.dragony.uykualarm/.ui.MainActivity t11}
