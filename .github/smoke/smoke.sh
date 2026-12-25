@@ -19,7 +19,7 @@ echo "emulator time $EMU_HM ($NOW)" >> $OUT/steps.txt
 python3 - "$NOW" "$EMU_HM" > prefs.xml <<'PY'
 import sys, json, html
 now=int(sys.argv[1]); h,m=map(int,sys.argv[2].split(':'))
-m2=(h*60+m+2)%1440
+m2=(h*60+m+7)%1440
 alarms=[
  {"id":1,"h":m2//60,"m":m2%60,"d":0,"l":"Test","e":True,"g":True,"v":True,"s":0},
  {"id":2,"h":7,"m":0,"d":31,"l":"İş","e":True,"g":True,"v":True,"s":0},
@@ -62,10 +62,10 @@ for mode in no yes; do
   adb shell am force-stop $P; sleep 2
 done
 adb shell dumpsys alarm | grep -A3 "$P" | head -30 >> $OUT/alarms.txt
-# Lock the screen and wait for the test alarm (rings ~2 min after seeding)
+# Lock the screen and wait for the test alarm (rings ~7 min after seeding)
 adb shell am start -W -n $P/.ui.MainActivity >> $OUT/steps.txt 2>&1; sleep 3
 adb shell input keyevent KEYCODE_SLEEP
-for i in $(seq 1 30); do
+for i in $(seq 1 70); do
   sleep 6
   if adb shell dumpsys activity activities | grep -q "RingActivity"; then echo "ring seen after $((i*6))s" >> $OUT/steps.txt; break; fi
 done

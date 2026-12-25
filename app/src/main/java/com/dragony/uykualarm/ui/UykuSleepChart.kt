@@ -151,7 +151,14 @@ class UykuSleepChart @JvmOverloads constructor(
         val top = context.uykuDpf(22f)
         val bottom = height - labelH
         val full = bottom - top
-        val slot = w / n
+        // The goal label sits in a gutter on the right, level with the goal line, so it never covers a bar.
+        val gutter = if (goal > 0 && goalLabel.isNotEmpty()) {
+            goalTextPaint.measureText(goalLabel, 0, goalLabel.length) + context.uykuDpf(8f)
+        } else {
+            0f
+        }
+        val plotW = w - gutter
+        val slot = plotW / n
         val barW = (slot * if (n <= 7) 0.5f else 0.62f).coerceIn(context.uykuDpf(3f), context.uykuDpf(28f))
         val r = barW / 2f
         val maxMinutes = days.maxOf { it.second }
@@ -185,9 +192,16 @@ class UykuSleepChart @JvmOverloads constructor(
         // Goal line
         if (goal > 0) {
             val gy = bottom - full * goal / scaleMax
-            canvas.drawLine(0f, gy, w, gy, goalPaint)
+            canvas.drawLine(0f, gy, plotW, gy, goalPaint)
             if (goalLabel.isNotEmpty()) {
-                canvas.drawText(goalLabel, 0, goalLabel.length, w - context.uykuDpf(2f), gy - context.uykuDpf(5f), goalTextPaint)
+                val fm = goalTextPaint.fontMetrics
+                val baselineY = gy - (fm.ascent + fm.descent) / 2f
+                val x = when (goalTextPaint.textAlign) {
+                    Paint.Align.RIGHT -> w
+                    Paint.Align.CENTER -> plotW + gutter / 2f
+                    else -> plotW + context.uykuDpf(6f)
+                }
+                canvas.drawText(goalLabel, 0, goalLabel.length, x, baselineY, goalTextPaint)
             }
         }
 
